@@ -28,4 +28,4 @@ I use coding agents (Claude Code, Codex CLI, Google Antigravity) with separate r
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/julio-sebastian-carrillo-reyes-5b8078388) · [GitHub](https://github.com/ImSebass)
+[LinkedIn](https://www.linkedin.com/in/julio-sebastian-carrillo-reyes-5b8078388) · [GitHub](https://github.com/ImSebass) · [jusecare015@gmail.com](mailto:jusecare015@gmail.com)
